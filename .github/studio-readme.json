@@ -1,0 +1,18 @@
+{
+  "title": "cosmos-starter",
+  "description": "Cosmos project template.",
+  "navigation": {
+    "Overview": "#overview",
+    "Development": "#development",
+    "License": "#license",
+    "Support": "#support",
+    "Issues": "https://github.com/phenix3443/cosmos-starter/issues"
+  },
+  "badges": [
+    {
+      "label": "License: MIT",
+      "url": "https://github.com/phenix3443/cosmos-starter/blob/main/LICENSE",
+      "image": "https://img.shields.io/badge/license-MIT-blue"
+    }
+  ]
+}
